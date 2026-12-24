@@ -55,11 +55,11 @@ Take the wheel yourself, or set it to Auto and the plough clears the street, win
 
 ## About the game
 
-Million Plough covers a street in a million snowflakes and gives you the plough. Drive it with the keyboard or a finger on your phone, scrape the road clear down to the tarmac and watch the counter fall. Hold it at zero until the countdown runs out to win the round, then the snow falls again.
+Million Plough covers a street in a million snowflakes and leaves the clearing to you. Move with the keyboard or a finger on your phone, scrape the road clear down to the tarmac and watch the counter fall. Hold it at zero until the countdown runs out to win the round, then the snow falls again.
 
-### Bigger machines as you go
+### From a hand tool to a machine
 
-A tracked snow plough to start, then a snow blower that throws an arc of snow, a piste groomer and a winter truck with a salt spreader. Work around the parked cars and the lamp posts.
+You start with a snow shovel in your hands, in first person. At 25% you unlock the power shovel that throws the snow far away, at 50% a piste groomer, and at 75% a winter truck with a salt spreader. The row at the bottom shows which one is next and fills up as you get close. Work around the parked cars and the lamp posts.
 
 ### Your chat picks a side
 
@@ -91,7 +91,7 @@ English, Spanish, Portuguese, French, German, Italian, Indonesian, Arabic, Turki
 <details>
 <summary><strong>How do I play Million Plough?</strong></summary>
 
-Drive the plough with WASD or the arrow keys in the dashboard preview, or drag on the game on a phone. Hold right click to turn the camera, or use two fingers. Prefer to talk to chat? Set it to Auto and it plays itself.
+Move with WASD or the arrow keys in the dashboard preview, or drag on the game on a phone. Hold right click to turn the camera, or use two fingers. Prefer to talk to chat? Set it to Auto and it plays itself.
 
 </details>
 
